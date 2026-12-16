@@ -1,0 +1,75 @@
+{
+  "source": "src/docs/Open-applications-companies.md",
+  "title": "Open applications: Norwegian consultancies",
+  "preamble": [
+    "A starting list for an open application. The first part is consultancies in Oslo, with a mix of fullstack delivery and AI. The later parts are larger private companies, then mid-size and other Nordic companies, then international companies with people in Norway, that use AI in a product or in how they build. The closest matches are the ones that put agents or language models into something people use.",
+    "You have not written C# as your main language. Houses that lead with .NET are still on the list when they also want React, Python, or AI in the product."
+  ],
+  "sections": [
+    {
+      "id": "closest",
+      "title": "Closest",
+      "notes": []
+    },
+    {
+      "id": "small",
+      "title": "Small",
+      "notes": []
+    },
+    {
+      "id": "mid-size",
+      "title": "Mid-size",
+      "notes": []
+    },
+    {
+      "id": "large",
+      "title": "Large",
+      "notes": []
+    },
+    {
+      "id": "larger-private-companies",
+      "title": "Larger private companies",
+      "notes": [
+        "These are product companies and other large private employers, not consultancies. The first ones are the closest to fullstack work plus a language model in production."
+      ]
+    },
+    {
+      "id": "mid-size-and-other-nordic-companies",
+      "title": "Mid-size and other Nordic companies",
+      "notes": [
+        "These are product companies and Nordic software houses that are not already in the sections above. The first three are the closest to an agent that is already in use."
+      ]
+    },
+    {
+      "id": "international-companies-with-people-in-norway",
+      "title": "International companies with people in Norway",
+      "notes": [
+        "These companies are not Norwegian. They have an office or an engineering group in Norway. The first one is the closest to building with language models.",
+        "ServiceNow, the product company, is not on this list. The Norwegian registration I could find is a care-of address, not an engineering office. Your ServiceNow years fit customers that run the platform. One of those, Statkraft, already has a letter."
+      ]
+    },
+    {
+      "id": "research-institutes",
+      "title": "Research institutes",
+      "notes": [
+        "Simula is already sent. These are the other institutes that do applied computing or AI. They hire researchers. An open application should say you build software, not that you are a research scientist. You do not have a completed master's degree."
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "id": "laminar",
+      "name": "Laminar",
+      "url": "https://laminar.no",
+      "section": "Closest",
+      "summary": "builds AI agents, automation, and integrations for small and mid-size companies, and they run the systems afterwards.",
+      "notes": [
+        "They have an open application and ask for something already in production, in TypeScript, Python, or .NET.",
+        "They want the email written by you."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    }
+  ]
+}

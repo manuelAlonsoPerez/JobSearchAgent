@@ -176,19 +176,19 @@ Render with `render_pdf`. Title: `Open application — {Company}`.
 
 As specified above. A small test with a fixture of two companies plus one non-company paragraph.
 
-### C2 — Choose one profile per company · `CODE`+`JEV`
+### ☑ C2 — Choose one profile per company · `CODE`+`JEV`
 
 Load `--companies`. Unknown `--company` fails with the known ids. For each selected company, choose one of the four profile ids under `match_rules`, write `open-applications-profile-matches.json`, and print `company id → profile id`. `--profile` overrides the choice when passed. Missing JSON fails clearly.
 
-### C3 — Write one letter · `GEN`
+### ☑ C3 — Write one letter · `GEN`
 
 One company and its chosen profile. The prompt includes the company record, section notes, that profile's facts, its CV text, `not_claimed`, and `profile_reason`. Returns the letter text only.
 
-### C4 — Fact-check · `CODE`
+### ☑ C4 — Fact-check · `CODE`
 
 Reject any skill on the chosen profile's `not_claimed` list, and any employer, degree, year, or skill that is not on that profile or the shared block. A fact that exists only on a different profile fails. On failure, retry C3 up to `MAX_ARTIFACT_ATTEMPTS`, then skip that company with a non-zero mark for that company only.
 
-### C5 — PDF batch · `CODE`
+### ☑ C5 — PDF batch · `CODE`
 
 The CLI above. Default `--output` is `src/docs`. Loop companies. Always replace the existing PDF. Print each path, `profile_id`, and `replaced` when the file was overwritten.
 
@@ -196,4 +196,4 @@ The CLI above. Default `--output` is `src/docs`. Loop companies. Always replace 
 
 Wiring `write_cover_letter(state)` to this writer. Fetching company websites. Norwegian letters. Inventing a fifth profile. Mixing skills from two profiles into one letter. Sending email. Easy Apply.
 
-C1 is done: `src/docs/open-applications-companies.json`, parsed by `preparation/open_applications.py`. Next part is **C2**. Do not implement C3–C5 in that turn.
+C1–C5 are implemented. `write_cover_letter(state)` is still the pending graph artifact. Open-application PDFs come from `python -m jobsearchagent.cover_letters`.

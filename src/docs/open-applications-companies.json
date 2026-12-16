@@ -58,20 +58,6 @@
   ],
   "companies": [
     {
-      "id": "laminar",
-      "name": "Laminar",
-      "url": "https://laminar.no",
-      "section": "Closest",
-      "summary": "builds AI agents, automation, and integrations for small and mid-size companies, and they run the systems afterwards.",
-      "notes": [
-        "They have an open application and ask for something already in production, in TypeScript, Python, or .NET.",
-        "They want the email written by you."
-      ],
-      "already_prepared": false,
-      "say_you_build": false,
-      "former_employer": false
-    },
-    {
       "id": "compile",
       "name": "Compile",
       "url": "https://compile.no",
@@ -118,9 +104,7 @@
       "url": "https://www.blank.no",
       "section": "Small",
       "summary": "is a product studio in Oslo, about 50 designers and developers.",
-      "notes": [
-        "They build digital products for clients and for themselves."
-      ],
+      "notes": ["They build digital products for clients and for themselves."],
       "already_prepared": false,
       "say_you_build": false,
       "former_employer": false
@@ -142,9 +126,7 @@
       "url": "https://www.kantega.no",
       "section": "Mid-size",
       "summary": "is employee-owned, about 200 people, with developers and designers.",
-      "notes": [
-        "They do system development and applied AI."
-      ],
+      "notes": ["They do system development and applied AI."],
       "already_prepared": false,
       "say_you_build": false,
       "former_employer": false
@@ -192,9 +174,7 @@
       "url": "https://www.itera.com/no/",
       "section": "Mid-size",
       "summary": "combines technology, design, and business advice.",
-      "notes": [
-        "They build digital products and work with data and AI."
-      ],
+      "notes": ["They build digital products and work with data and AI."],
       "already_prepared": false,
       "say_you_build": false,
       "former_employer": false
@@ -218,9 +198,7 @@
       "url": "https://noaignite.com",
       "section": "Mid-size",
       "summary": "is a Nordic product consultancy with an Oslo office.",
-      "notes": [
-        "They combine strategy, design, and technology."
-      ],
+      "notes": ["They combine strategy, design, and technology."],
       "already_prepared": false,
       "say_you_build": false,
       "former_employer": false
@@ -287,9 +265,7 @@
       "url": "https://www.knowit.no",
       "section": "Large",
       "summary": "is a Nordic consultancy with an Oslo office.",
-      "notes": [
-        "They build custom systems, integrations, and platforms."
-      ],
+      "notes": ["They build custom systems, integrations, and platforms."],
       "already_prepared": false,
       "say_you_build": false,
       "former_employer": false
@@ -314,9 +290,7 @@
       "url": "https://www.capgemini.com/no-no/",
       "section": "Large",
       "summary": "is an international consultancy with a large Norwegian practice.",
-      "notes": [
-        "They do system development and cloud work for large clients."
-      ],
+      "notes": ["They do system development and cloud work for large clients."],
       "already_prepared": false,
       "say_you_build": false,
       "former_employer": false
@@ -327,9 +301,7 @@
       "url": "https://www.twoday.com",
       "section": "Large",
       "summary": "is a Nordic consultancy.",
-      "notes": [
-        "They deliver software, data, and digital services."
-      ],
+      "notes": ["They deliver software, data, and digital services."],
       "already_prepared": false,
       "say_you_build": false,
       "former_employer": false
@@ -504,9 +476,7 @@
       "url": "https://www.piano.io",
       "section": "Larger private companies",
       "summary": "has an Oslo team that runs a real-time data platform and uses AI tools in daily engineering.",
-      "notes": [
-        "A cover letter for that platform role is already written."
-      ],
+      "notes": ["A cover letter for that platform role is already written."],
       "already_prepared": true,
       "say_you_build": false,
       "former_employer": false
@@ -603,9 +573,7 @@
       "url": "https://tibber.com",
       "section": "Mid-size and other Nordic companies",
       "summary": "sells digital electricity across the Nordics and has a Norwegian site.",
-      "notes": [
-        "A published AI platform role was based in Stockholm."
-      ],
+      "notes": ["A published AI platform role was based in Stockholm."],
       "already_prepared": false,
       "say_you_build": false,
       "former_employer": false
@@ -616,9 +584,7 @@
       "url": "https://www.futurice.com",
       "section": "Mid-size and other Nordic companies",
       "summary": "is a Finnish consultancy that builds digital products and does AI work.",
-      "notes": [
-        "The offices are in Finland and other European cities."
-      ],
+      "notes": ["The offices are in Finland and other European cities."],
       "already_prepared": false,
       "say_you_build": false,
       "former_employer": false

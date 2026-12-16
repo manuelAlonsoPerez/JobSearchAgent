@@ -1,0 +1,817 @@
+{
+  "source": "src/docs/Open-applications-companies.md",
+  "title": "Open applications: Norwegian consultancies",
+  "preamble": [
+    "A starting list for an open application. The first part is consultancies in Oslo, with a mix of fullstack delivery and AI. The later parts are larger private companies, then mid-size and other Nordic companies, then international companies with people in Norway, that use AI in a product or in how they build. The closest matches are the ones that put agents or language models into something people use.",
+    "You have not written C# as your main language. Houses that lead with .NET are still on the list when they also want React, Python, or AI in the product."
+  ],
+  "sections": [
+    {
+      "id": "closest",
+      "title": "Closest",
+      "notes": []
+    },
+    {
+      "id": "small",
+      "title": "Small",
+      "notes": []
+    },
+    {
+      "id": "mid-size",
+      "title": "Mid-size",
+      "notes": []
+    },
+    {
+      "id": "large",
+      "title": "Large",
+      "notes": []
+    },
+    {
+      "id": "larger-private-companies",
+      "title": "Larger private companies",
+      "notes": [
+        "These are product companies and other large private employers, not consultancies. The first ones are the closest to fullstack work plus a language model in production."
+      ]
+    },
+    {
+      "id": "mid-size-and-other-nordic-companies",
+      "title": "Mid-size and other Nordic companies",
+      "notes": [
+        "These are product companies and Nordic software houses that are not already in the sections above. The first three are the closest to an agent that is already in use."
+      ]
+    },
+    {
+      "id": "international-companies-with-people-in-norway",
+      "title": "International companies with people in Norway",
+      "notes": [
+        "These companies are not Norwegian. They have an office or an engineering group in Norway. The first one is the closest to building with language models.",
+        "ServiceNow, the product company, is not on this list. The Norwegian registration I could find is a care-of address, not an engineering office. Your ServiceNow years fit customers that run the platform. One of those, Statkraft, already has a letter."
+      ]
+    },
+    {
+      "id": "research-institutes",
+      "title": "Research institutes",
+      "notes": [
+        "Simula is already sent. These are the other institutes that do applied computing or AI. They hire researchers. An open application should say you build software, not that you are a research scientist. You do not have a completed master's degree."
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "id": "laminar",
+      "name": "Laminar",
+      "url": "https://laminar.no",
+      "section": "Closest",
+      "summary": "builds AI agents, automation, and integrations for small and mid-size companies, and they run the systems afterwards.",
+      "notes": [
+        "They have an open application and ask for something already in production, in TypeScript, Python, or .NET.",
+        "They want the email written by you."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "compile",
+      "name": "Compile",
+      "url": "https://compile.no",
+      "section": "Closest",
+      "summary": "is a small consultancy for experienced developers.",
+      "notes": [
+        "They want senior fullstack work, React or a similar frontend, and LLM features inside applications."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "novanet",
+      "name": "Novanet",
+      "url": "https://novanet.no",
+      "section": "Closest",
+      "summary": "is a senior consultancy of about 40 people in Oslo.",
+      "notes": [
+        "They hire fullstack developers and want AI both in how the team works and in what they ship.",
+        "The stack they name is .NET plus a modern frontend."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "skrastrek",
+      "name": "Skråstrek",
+      "url": "https://skrastrek.io",
+      "section": "Small",
+      "summary": "is a small, employee-owned consultancy at Stortorvet.",
+      "notes": [
+        "They build digital products at customers and also own their own product, fest.ly.",
+        "An email to hei@skrastrek.io is already drafted."
+      ],
+      "already_prepared": true,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "blank",
+      "name": "Blank",
+      "url": "https://www.blank.no",
+      "section": "Small",
+      "summary": "is a product studio in Oslo, about 50 designers and developers.",
+      "notes": [
+        "They build digital products for clients and for themselves."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "alv",
+      "name": "Alv",
+      "url": "https://alv.no",
+      "section": "Small",
+      "summary": "is a small Oslo consultancy, about 30 people, that builds custom software for clients.",
+      "notes": [],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "kantega",
+      "name": "Kantega",
+      "url": "https://www.kantega.no",
+      "section": "Mid-size",
+      "summary": "is employee-owned, about 200 people, with developers and designers.",
+      "notes": [
+        "They do system development and applied AI."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "miles",
+      "name": "Miles",
+      "url": "https://www.miles.no",
+      "section": "Mid-size",
+      "summary": "builds and modernises systems, and has a data and AI practice.",
+      "notes": [
+        "They name React, TypeScript, and Google Cloud among the tools they use."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "systek",
+      "name": "Systek",
+      "url": "https://systek.no",
+      "section": "Mid-size",
+      "summary": "is employee-owned and based in Oslo.",
+      "notes": [
+        "They deliver frontend, Java, .NET, cloud, and data work, including on public-sector systems."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "webstep",
+      "name": "Webstep",
+      "url": "https://webstep.no",
+      "section": "Mid-size",
+      "summary": "has several hundred senior consultants across Java, .NET, Python, and JavaScript, and delivers on AWS, Azure, and Google Cloud.",
+      "notes": [],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "itera",
+      "name": "Itera",
+      "url": "https://www.itera.com/no/",
+      "section": "Mid-size",
+      "summary": "combines technology, design, and business advice.",
+      "notes": [
+        "They build digital products and work with data and AI."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "sonat",
+      "name": "Sonat",
+      "url": "https://sonat.no",
+      "section": "Mid-size",
+      "summary": "has offices in Bergen, Oslo, and Trondheim.",
+      "notes": [
+        "They do software development in JavaScript, Java, and .NET, and they take on AI work for industry and finance."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "noa-ignite",
+      "name": "NoA Ignite",
+      "url": "https://noaignite.com",
+      "section": "Mid-size",
+      "summary": "is a Nordic product consultancy with an Oslo office.",
+      "notes": [
+        "They combine strategy, design, and technology."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "computas",
+      "name": "Computas",
+      "url": "https://computas.com",
+      "section": "Mid-size",
+      "summary": "is employee-owned, about 300 people, in Oslo.",
+      "notes": [
+        "They build cloud, data, and AI systems for public and private clients.",
+        "An application for their developer ad is already written."
+      ],
+      "already_prepared": true,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "columbus",
+      "name": "Columbus",
+      "url": "https://www.columbusglobal.com",
+      "section": "Mid-size",
+      "summary": "is an international consultancy with an Oslo office.",
+      "notes": [
+        "Their Norwegian AI ad is about agents and generative AI for customers.",
+        "The screening answers for that ad are already written."
+      ],
+      "already_prepared": true,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "bekk",
+      "name": "Bekk",
+      "url": "https://www.bekk.no",
+      "section": "Large",
+      "summary": "is a large Oslo consultancy.",
+      "notes": [
+        "They build digital products for customers such as NAV and Vipps, and they take open applications from experienced developers."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "bouvet",
+      "name": "Bouvet",
+      "url": "https://www.bouvet.no",
+      "section": "Large",
+      "summary": "is a large Norwegian consultancy.",
+      "notes": [
+        "They hire people who use AI in delivery and who build with it.",
+        "Oslo has relevant ads.",
+        "The generic open application found online is for the Stavanger office."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "knowit",
+      "name": "Knowit",
+      "url": "https://www.knowit.no",
+      "section": "Large",
+      "summary": "is a Nordic consultancy with an Oslo office.",
+      "notes": [
+        "They build custom systems, integrations, and platforms."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "sopra-steria",
+      "name": "Sopra Steria",
+      "url": "https://www.soprasteria.no",
+      "section": "Large",
+      "summary": "is one of the largest consultancies in Norway.",
+      "notes": [
+        "They digitalise public and private clients, including with AI.",
+        "You worked there from 2022 to 2024, so an open application would be a return."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": true
+    },
+    {
+      "id": "capgemini",
+      "name": "Capgemini",
+      "url": "https://www.capgemini.com/no-no/",
+      "section": "Large",
+      "summary": "is an international consultancy with a large Norwegian practice.",
+      "notes": [
+        "They do system development and cloud work for large clients."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "twoday",
+      "name": "Twoday",
+      "url": "https://www.twoday.com",
+      "section": "Large",
+      "summary": "is a Nordic consultancy.",
+      "notes": [
+        "They deliver software, data, and digital services."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "netcompany",
+      "name": "Netcompany",
+      "url": "https://netcompany.com",
+      "section": "Large",
+      "summary": "is a large Nordic consultancy.",
+      "notes": [
+        "They build and run business systems, much of it for the public sector."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "schibsted",
+      "name": "Schibsted",
+      "url": "https://schibsted.com",
+      "section": "Larger private companies",
+      "summary": "owns media and marketplaces, including VG.",
+      "notes": [
+        "VG has been hiring fullstack developers to put personalisation, RAG, and agents into the product, with React, TypeScript, Python, and Node."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "amedia",
+      "name": "Amedia",
+      "url": "https://www.amedia.no",
+      "section": "Larger private companies",
+      "summary": "publishes local newspapers and has a team building reader-facing AI products on Google Cloud: RAG, agents, and checks so the answer stays tied to the paper's own articles.",
+      "notes": [
+        "An experience text for their senior AI role is already written."
+      ],
+      "already_prepared": true,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "vipps-mobilepay",
+      "name": "Vipps MobilePay",
+      "url": "https://www.vippsmobilepay.com",
+      "section": "Larger private companies",
+      "summary": "is the Nordic payment app.",
+      "notes": [
+        "They have hired for an AI platform and for agentic commerce, where an assistant helps people find and pay for things."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "cognite",
+      "name": "Cognite",
+      "url": "https://www.cognite.com",
+      "section": "Larger private companies",
+      "summary": "builds software that makes industrial data usable by people and by AI agents.",
+      "notes": [
+        "The company is in Oslo.",
+        "The domain is industry, not the accounting work on your CV."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "telenor",
+      "name": "Telenor",
+      "url": "https://www.telenor.com",
+      "section": "Larger private companies",
+      "summary": "is a telecom group with its technology base at Fornebu.",
+      "notes": [
+        "They use AI inside the company and have hired engineers for agentic AI.",
+        "Your Telenor work was a ServiceNow delivery for Shared Services, not a job at Telenor."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "remarkable",
+      "name": "reMarkable",
+      "url": "https://remarkable.com",
+      "section": "Larger private companies",
+      "summary": "makes a digital paper tablet and has a product and engineering office in Oslo.",
+      "notes": [
+        "They are bringing AI into how teams build software.",
+        "A published backend role there is Go on Google Cloud."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "kahoot",
+      "name": "Kahoot!",
+      "url": "https://kahoot.com",
+      "section": "Larger private companies",
+      "summary": "is a learning-product company with its main office in Oslo.",
+      "notes": [
+        "They are building an agent-driven data platform.",
+        "That public work is data engineering, not application development."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "gjensidige",
+      "name": "Gjensidige",
+      "url": "https://www.gjensidige.no",
+      "section": "Larger private companies",
+      "summary": "is a Nordic insurer.",
+      "notes": [
+        "Their claims team puts language, image, and voice models into production.",
+        "The screening answers for that AI engineer role are already written."
+      ],
+      "already_prepared": true,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "fremtind",
+      "name": "Fremtind",
+      "url": "https://www.fremtind.no",
+      "section": "Larger private companies",
+      "summary": "is the insurance company behind SpareBank 1 and DNB.",
+      "notes": [
+        "They have hired AI engineers.",
+        "The form answers for that role are already written."
+      ],
+      "already_prepared": true,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "equinor",
+      "name": "Equinor",
+      "url": "https://www.equinor.com",
+      "section": "Larger private companies",
+      "summary": "is an energy company.",
+      "notes": [
+        "They have hired for agentic AI.",
+        "The published roles sit closer to data science than to fullstack product work."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "pexip",
+      "name": "Pexip",
+      "url": "https://www.pexip.com",
+      "section": "Larger private companies",
+      "summary": "builds secure video software, with an office at Lilleaker.",
+      "notes": [
+        "The client team builds the web, desktop, and mobile apps, and they use AI in development.",
+        "The platform team is a separate seat, and that one was a no."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "piano",
+      "name": "Piano",
+      "url": "https://www.piano.io",
+      "section": "Larger private companies",
+      "summary": "has an Oslo team that runs a real-time data platform and uses AI tools in daily engineering.",
+      "notes": [
+        "A cover letter for that platform role is already written."
+      ],
+      "already_prepared": true,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "visma",
+      "name": "Visma",
+      "url": "https://www.visma.com",
+      "section": "Mid-size and other Nordic companies",
+      "summary": "is a Nordic software group.",
+      "notes": [
+        "Visma Enterprise in Oslo takes open applications from developers and says the work should be agentic: you frame the problem, and you check what the agent produces.",
+        "They say the stack you come from matters less than that."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "boost-ai",
+      "name": "boost.ai",
+      "url": "https://boost.ai",
+      "section": "Mid-size and other Nordic companies",
+      "summary": "builds conversational and agentic AI for banks, insurers, and telecoms.",
+      "notes": [
+        "The head office is in Sandnes, with an office in Oslo.",
+        "The company is now part of Automation Anywhere.",
+        "Your agent answers from documents.",
+        "Their product also does voice."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "strise",
+      "name": "Strise",
+      "url": "https://strise.ai",
+      "section": "Mid-size and other Nordic companies",
+      "summary": "is an Oslo company.",
+      "notes": [
+        "It reads registries and documents and prepares case files for banks and other firms that screen customers.",
+        "An open application is published.",
+        "The domain is financial crime, which you have not worked in."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "sanity",
+      "name": "Sanity",
+      "url": "https://www.sanity.io",
+      "section": "Mid-size and other Nordic companies",
+      "summary": "builds a content platform used by product teams.",
+      "notes": [
+        "The company started in Oslo and also has offices in San Francisco and London."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "ardoq",
+      "name": "Ardoq",
+      "url": "https://www.ardoq.com",
+      "section": "Mid-size and other Nordic companies",
+      "summary": "builds a platform that maps how a company's systems fit together.",
+      "notes": [
+        "The office is in Oslo.",
+        "The public ads I could see were not a senior fullstack seat."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "volue",
+      "name": "Volue",
+      "url": "https://www.volue.com",
+      "section": "Mid-size and other Nordic companies",
+      "summary": "builds software for the power industry, with offices in Norway and the rest of Europe.",
+      "notes": [
+        "They have advertised an AI developer role.",
+        "That ad was for Arendal and Gdansk, not Oslo."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "tibber",
+      "name": "Tibber",
+      "url": "https://tibber.com",
+      "section": "Mid-size and other Nordic companies",
+      "summary": "sells digital electricity across the Nordics and has a Norwegian site.",
+      "notes": [
+        "A published AI platform role was based in Stockholm."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "futurice",
+      "name": "Futurice",
+      "url": "https://www.futurice.com",
+      "section": "Mid-size and other Nordic companies",
+      "summary": "is a Finnish consultancy that builds digital products and does AI work.",
+      "notes": [
+        "The offices are in Finland and other European cities."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "netlight",
+      "name": "Netlight",
+      "url": "https://www.netlight.com",
+      "section": "Mid-size and other Nordic companies",
+      "summary": "is a Nordic consultancy.",
+      "notes": [
+        "Developers sit inside the client's product team.",
+        "The company is based in Stockholm and works across the Nordics."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "url": "https://www.microsoft.com",
+      "section": "International companies with people in Norway",
+      "summary": "has a development centre in Oslo, Trondheim, and Tromsø.",
+      "notes": [
+        "Those teams build services behind Microsoft 365 Copilot.",
+        "A published engineering ad accepts Python and JavaScript among other languages, and also C, C++, C#, and Rust.",
+        "The scale is far beyond one firm."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce",
+      "url": "https://www.salesforce.com",
+      "section": "International companies with people in Norway",
+      "summary": "has a role in Oslo for engineers who build and deploy agentic systems on Agentforce, inside customer environments.",
+      "notes": [
+        "They want the Salesforce platform, including Apex.",
+        "You have not worked on that platform.",
+        "The ad also says about a quarter of the time is travel."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "amazon-web-services",
+      "name": "Amazon Web Services",
+      "url": "https://aws.amazon.com",
+      "section": "International companies with people in Norway",
+      "summary": "has a Norway branch in Oslo.",
+      "notes": [
+        "The published role there is solutions architect for customers, including their AI services.",
+        "It is not a seat building the product."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "sap",
+      "name": "SAP",
+      "url": "https://www.sap.com",
+      "section": "International companies with people in Norway",
+      "summary": "has people in Oslo.",
+      "notes": [
+        "The AI ad found there was a sales role, not a developer role.",
+        "An open application should say that you build."
+      ],
+      "already_prepared": false,
+      "say_you_build": true,
+      "former_employer": false
+    },
+    {
+      "id": "accenture",
+      "name": "Accenture",
+      "url": "https://www.accenture.com",
+      "section": "International companies with people in Norway",
+      "summary": "has its Norwegian office in Oslo.",
+      "notes": [
+        "They consult on technology and AI for large clients.",
+        "The work is consultancy, which you have done before."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "ibm",
+      "name": "IBM",
+      "url": "https://www.ibm.com",
+      "section": "International companies with people in Norway",
+      "summary": "has its Norwegian company in Oslo, with about 140 people.",
+      "notes": [
+        "They sell and consult, including the watsonx AI platform.",
+        "It is not a product engineering centre of the Microsoft kind."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle",
+      "url": "https://www.oracle.com",
+      "section": "International companies with people in Norway",
+      "summary": "has an office in Oslo.",
+      "notes": [
+        "The local company sells and consults on Oracle's database and cloud products."
+      ],
+      "already_prepared": false,
+      "say_you_build": false,
+      "former_employer": false
+    },
+    {
+      "id": "norsk-regnesentral",
+      "name": "Norsk Regnesentral",
+      "url": "https://nr.no",
+      "section": "Research institutes",
+      "summary": "is an Oslo institute of about 100 people.",
+      "notes": [
+        "They do applied research in artificial intelligence, machine learning, language technology, and image analysis.",
+        "Two out of three researchers have a PhD.",
+        "They take open applications as one PDF to HR@nr.no.",
+        "Their applied ICT group works on digitalisation and on using AI to read regulations.",
+        "That is the closest group to your work.",
+        "The image and statistics groups train models.",
+        "You have not done that."
+      ],
+      "already_prepared": false,
+      "say_you_build": true,
+      "former_employer": false
+    },
+    {
+      "id": "sintef",
+      "name": "SINTEF",
+      "url": "https://www.sintef.no",
+      "section": "Research institutes",
+      "summary": "is Norway's largest research institute, with people in Oslo and Trondheim.",
+      "notes": [
+        "SINTEF Digital does research on software and AI.",
+        "The careers page is the place to look.",
+        "The ads up now are scientist roles, not a developer role."
+      ],
+      "already_prepared": false,
+      "say_you_build": true,
+      "former_employer": false
+    },
+    {
+      "id": "ife",
+      "name": "IFE",
+      "url": "https://ife.no",
+      "section": "Research institutes",
+      "summary": "is the Institute for Energy Technology, at Kjeller.",
+      "notes": [
+        "They research energy systems and the digital systems around them."
+      ],
+      "already_prepared": false,
+      "say_you_build": true,
+      "former_employer": false
+    },
+    {
+      "id": "norce",
+      "name": "NORCE",
+      "url": "https://www.norceresearch.no",
+      "section": "Research institutes",
+      "summary": "is a research institute based in Bergen.",
+      "notes": [
+        "A current ad is for a research scientist in embedded AI and sensors.",
+        "It prefers a PhD and C or C++.",
+        "That is not your work, and the place is Bergen."
+      ],
+      "already_prepared": false,
+      "say_you_build": true,
+      "former_employer": false
+    },
+    {
+      "id": "ffi",
+      "name": "FFI",
+      "url": "https://www.ffi.no",
+      "section": "Research institutes",
+      "summary": "is the Norwegian Defence Research Establishment, at Kjeller.",
+      "notes": [
+        "Research posts there expect a clearance at the level of Hemmelig.",
+        "A separate ServiceNow developer ad at FFI was already judged.",
+        "This note is about the institute, not that ad."
+      ],
+      "already_prepared": false,
+      "say_you_build": true,
+      "former_employer": false
+    }
+  ]
+}

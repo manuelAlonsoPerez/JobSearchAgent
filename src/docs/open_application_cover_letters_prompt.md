@@ -158,13 +158,13 @@ Sanitize path characters in the company name. Replacing that filename is require
 
 Inputs to the writer, per company:
 
-- Company `name`, `url`, `section`, `summary`, `notes`, and the flags
+- Company `name`, `url`, `letter_language`, `section`, `summary`, `notes`, and the flags
 - The section notes for that company's section
 - The chosen profile only: facts, skills, dates, employers, `not_claimed`, and `profile_reason`
 - The shared candidate block
 - Text extracted from that profile's source CV in `src/docs`
 
-The letter is one page, plain prose, English, addressed as an open application to that company. Lead with the real overlap between the chosen profile and what the company does. State a gap the company note already names, in one sentence, when the fit is partial. `say_you_build` means the letter says you build software. `former_employer` means a return to that employer, with the years from the profile.
+The letter is one page, plain prose, in that company's `letter_language` (`Norwegian` or `English`, taken from the company site), addressed as an open application to that company. Lead with the real overlap between the chosen profile and what the company does. State a gap the company note already names, in one sentence, when the fit is partial. `say_you_build` means the letter says you build software. `former_employer` means a return to that employer, with the years from the profile.
 
 Render with `render_pdf`. Title: `Open application — {Company}`.
 

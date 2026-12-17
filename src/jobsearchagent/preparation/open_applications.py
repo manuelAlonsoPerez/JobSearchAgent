@@ -2,6 +2,8 @@
 
 The markdown in ``src/docs/Open-applications-companies.md`` stays the source.
 This module does not choose a work profile and does not fetch company sites.
+``letter_language`` is the language of the page at that company's url, read
+once from the live site and stored here.
 """
 
 from __future__ import annotations
@@ -34,6 +36,80 @@ _FORMER_EMPLOYER = re.compile(
     re.IGNORECASE,
 )
 _NOT_A_JOB_THERE = re.compile(r"not a job at", re.IGNORECASE)
+
+# Language of the page at each company url. Miles, Sonat, and Knowit publish
+# Norwegian pages with an English html lang attribute. Telenor, Capgemini's
+# /no-no/ page, and Vipps MobilePay publish English pages.
+_LETTER_LANGUAGES = {
+    "https://laminar.no": "Norwegian",
+    "https://compile.no": "Norwegian",
+    "https://novanet.no": "Norwegian",
+    "https://skrastrek.io": "Norwegian",
+    "https://www.blank.no": "Norwegian",
+    "https://alv.no": "Norwegian",
+    "https://www.kantega.no": "Norwegian",
+    "https://www.miles.no": "Norwegian",
+    "https://systek.no": "Norwegian",
+    "https://webstep.no": "Norwegian",
+    "https://www.itera.com/no/": "Norwegian",
+    "https://sonat.no": "Norwegian",
+    "https://computas.com": "Norwegian",
+    "https://www.bekk.no": "Norwegian",
+    "https://www.bouvet.no": "Norwegian",
+    "https://www.knowit.no": "Norwegian",
+    "https://www.soprasteria.no": "Norwegian",
+    "https://www.amedia.no": "Norwegian",
+    "https://www.gjensidige.no": "Norwegian",
+    "https://www.fremtind.no": "Norwegian",
+    "https://tibber.com": "Norwegian",
+    "https://nr.no": "Norwegian",
+    "https://www.sintef.no": "Norwegian",
+    "https://ife.no": "Norwegian",
+    "https://www.norceresearch.no": "Norwegian",
+    "https://www.ffi.no": "Norwegian",
+    "https://noaignite.com": "English",
+    "https://www.columbusglobal.com": "English",
+    "https://www.capgemini.com/no-no/": "English",
+    "https://www.twoday.com": "English",
+    "https://netcompany.com": "English",
+    "https://schibsted.com": "English",
+    "https://www.vippsmobilepay.com": "English",
+    "https://www.cognite.com": "English",
+    "https://www.telenor.com": "English",
+    "https://remarkable.com": "English",
+    "https://kahoot.com": "English",
+    "https://www.equinor.com": "English",
+    "https://www.pexip.com": "English",
+    "https://www.piano.io": "English",
+    "https://www.visma.com": "English",
+    "https://boost.ai": "English",
+    "https://strise.ai": "English",
+    "https://www.sanity.io": "English",
+    "https://www.ardoq.com": "English",
+    "https://www.volue.com": "English",
+    "https://www.futurice.com": "English",
+    "https://www.netlight.com": "English",
+    "https://www.microsoft.com": "English",
+    "https://www.salesforce.com": "English",
+    "https://aws.amazon.com": "English",
+    "https://www.sap.com": "English",
+    "https://www.accenture.com": "English",
+    "https://www.ibm.com": "English",
+    "https://www.oracle.com": "English",
+}
+
+
+def letter_language_for(url: str) -> str:
+    """Return ``Norwegian`` or ``English`` for a company site url."""
+
+    cleaned = url.strip()
+    if cleaned in _LETTER_LANGUAGES:
+        return _LETTER_LANGUAGES[cleaned]
+    trimmed = cleaned.rstrip("/")
+    for known, language in _LETTER_LANGUAGES.items():
+        if known.rstrip("/") == trimmed:
+            return language
+    return "English"
 
 
 def slugify(name: str) -> str:
@@ -188,6 +264,7 @@ def _company_from_paragraph(paragraph: str, url: str) -> dict[str, Any] | None:
         "id": slugify(name),
         "name": name,
         "url": url,
+        "letter_language": letter_language_for(url),
         "section": "",
         "summary": summary,
         "notes": sentences[1:],

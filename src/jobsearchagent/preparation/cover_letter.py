@@ -832,6 +832,7 @@ def _letter_messages(
         allow_unicode=True,
         sort_keys=False,
     )
+    language = _cover_letter_language(company)
     if previous and _phrase_only_errors(errors):
         banned = "\n".join(f"- {error}" for error in errors)
         return [
@@ -840,13 +841,14 @@ def _letter_messages(
                 "content": (
                     "You edit a cover letter. Delete every sentence that uses a "
                     "rejected phrase. Keep the other sentences. Do not add tools, "
-                    "employers, years, or certifications."
+                    "employers, years, or certifications. "
+                    f"Keep the letter in {language}."
                 ),
             },
             {
                 "role": "user",
                 "content": (
-                    f"Rewrite this letter to {company.get('name')}.\n"
+                    f"Rewrite this letter to {company.get('name')} in {language}.\n"
                     "Delete every sentence that uses a rejected phrase.\n"
                     f"Rejected:\n{banned}\n\n"
                     f"Letter:\n{previous}"
@@ -870,7 +872,7 @@ def _letter_messages(
             + ".\n\n"
         )
     user = f"""{retry}{banned}Write an open-application cover letter to {company.get("name")}.
-One page, plain prose, English. Mention the company by name.
+One page, plain prose, in {language}. Mention the company by name.
 Lead with the real overlap. When a note names a gap, state that gap in one sentence
 and point only at adjacent work on this profile.
 
@@ -897,6 +899,7 @@ Source CV excerpt (background only; omit anything not on the profile above):
             "role": "system",
             "content": (
                 "You write open-application cover letters for Manuel Alonso in Oslo. "
+                f"Write every sentence in {language}. "
                 "Use only the chosen profile and the shared candidate block. "
                 "Do not take skills, employers, certifications, or years from any "
                 "other profile. Do not claim not_claimed skills, model training, "
@@ -907,6 +910,15 @@ Source CV excerpt (background only; omit anything not on the profile above):
         },
         {"role": "user", "content": user},
     ]
+
+
+def _cover_letter_language(company: Mapping[str, Any]) -> str:
+    """Language the letter must be written in. Unknown values stay English."""
+
+    language = " ".join(str(company.get("letter_language") or "").split())
+    if language.casefold() in {"norwegian", "norsk"}:
+        return "Norwegian"
+    return "English"
 
 
 def _flag_instructions(company: Mapping[str, Any]) -> str:

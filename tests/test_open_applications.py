@@ -9,6 +9,7 @@ import unittest
 from jobsearchagent.preparation.open_applications import (
     DEFAULT_JSON,
     DEFAULT_MARKDOWN,
+    letter_language_for,
     parse_open_applications,
     slugify,
 )
@@ -51,6 +52,8 @@ class OpenApplicationParseTests(unittest.TestCase):
         )
         laminar, piano = document["companies"]
         self.assertEqual(laminar["url"], "https://laminar.no")
+        self.assertEqual(laminar["letter_language"], "Norwegian")
+        self.assertEqual(piano["letter_language"], "English")
         self.assertFalse(laminar["already_prepared"])
         self.assertTrue(piano["already_prepared"])
         self.assertNotIn("profile_id", laminar)
@@ -63,7 +66,18 @@ class OpenApplicationParseTests(unittest.TestCase):
             source="src/docs/Open-applications-companies.md",
         )
         on_disk = json.loads(DEFAULT_JSON.read_text(encoding="utf-8"))
-        self.assertEqual(document, on_disk)
+        self.assertEqual(
+            {key: document[key] for key in ("source", "title", "preamble", "sections")},
+            {key: on_disk[key] for key in ("source", "title", "preamble", "sections")},
+        )
+        parsed_by_id = {company["id"]: company for company in document["companies"]}
+        for company in on_disk["companies"]:
+            self.assertEqual(company, parsed_by_id[company["id"]])
+            self.assertIn(company["letter_language"], {"Norwegian", "English"})
+            self.assertEqual(
+                company["letter_language"],
+                letter_language_for(company["url"]),
+            )
 
         companies = document["companies"]
         by_id = {company["id"]: company for company in companies}

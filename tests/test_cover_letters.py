@@ -9,6 +9,7 @@ from pathlib import Path
 
 from jobsearchagent.models import JobState
 from jobsearchagent.preparation.cover_letter import (
+    ProfileMatch,
     _letter_messages,
     choose_profile,
     letter_fact_errors,
@@ -203,6 +204,29 @@ class CoverLetterTests(unittest.TestCase):
             self.assertEqual(matches["laminar"]["profile_id"], "ai-developer")
             self.assertTrue(any(line.endswith(" replaced") for line in second_logs))
             self.assertTrue(pdf.is_file())
+
+    def test_prompt_writes_in_the_company_site_language(self) -> None:
+        miles = _company(self.document, "miles")
+        english = dict(miles)
+        english["id"] = "twoday"
+        english["name"] = "Twoday"
+        english["letter_language"] = "English"
+        for company, language in ((miles, "Norwegian"), (english, "English")):
+            self.assertEqual(company["letter_language"], language)
+            messages = _letter_messages(
+                company,
+                ProfileMatch(company["id"], "fullstack-developer", "overlap", "test"),
+                self.profiles["fullstack-developer"],
+                self.shared,
+                section_notes=[],
+                preamble=[],
+                cv_text="React and TypeScript.",
+                previous="",
+                errors=[],
+            )
+            self.assertIn(f"plain prose, in {language}", messages[1]["content"])
+            self.assertIn(f"Write every sentence in {language}", messages[0]["content"])
+            self.assertNotIn("plain prose, English", messages[1]["content"])
 
     def test_ai_prompt_drops_express_from_the_source_cv(self) -> None:
         match = choose_profile(

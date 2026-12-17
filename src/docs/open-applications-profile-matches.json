@@ -1,6 +1,174 @@
 {
-  "laminar": {
+  "compile": {
+    "profile_id": "fullstack-developer",
+    "profile_reason": "Full-stack developer with 8+ years building web applications. Overlap with this company: React (5 years, production)."
+  },
+  "miles": {
+    "profile_id": "fullstack-developer",
+    "profile_reason": "Full-stack developer with 8+ years building web applications. Overlap with this company: React (5 years, production), TypeScript (1 year, production), GCP (1 year, supporting)."
+  },
+  "itera": {
     "profile_id": "ai-developer",
-    "profile_reason": "Applied AI developer. Overlap with this company: Python (2 years, production), CrewAI (1 year, production), TypeScript (1 year, supporting)."
+    "profile_reason": "Applied AI developer."
+  },
+  "bekk": {
+    "profile_id": "fullstack-developer",
+    "profile_reason": "Full-stack developer with 8+ years building web applications."
+  },
+  "bouvet": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "knowit": {
+    "profile_id": "fullstack-developer",
+    "profile_reason": "Full-stack developer with 8+ years building web applications."
+  },
+  "sopra-steria": {
+    "profile_id": "servicenow-developer",
+    "profile_reason": "ServiceNow developer and consultant."
+  },
+  "capgemini": {
+    "profile_id": "fullstack-developer",
+    "profile_reason": "Full-stack developer with 8+ years building web applications."
+  },
+  "twoday": {
+    "profile_id": "fullstack-developer",
+    "profile_reason": "Full-stack developer with 8+ years building web applications."
+  },
+  "netcompany": {
+    "profile_id": "frontend-developer",
+    "profile_reason": "Frontend developer."
+  },
+  "schibsted": {
+    "profile_id": "fullstack-developer",
+    "profile_reason": "Full-stack developer with 8+ years building web applications. Overlap with this company: React (5 years, production), TypeScript (1 year, production), Python (2 years, production), RAG (1 year, production)."
+  },
+  "amedia": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer. Overlap with this company: RAG (1 year, production), GCP (1 year, supporting)."
+  },
+  "vipps-mobilepay": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "cognite": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer. Overlap with this company: CrewAI (1 year, production)."
+  },
+  "telenor": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "remarkable": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer. Overlap with this company: GCP (1 year, supporting)."
+  },
+  "kahoot": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "gjensidige": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "fremtind": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "equinor": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "pexip": {
+    "profile_id": "fullstack-developer",
+    "profile_reason": "Full-stack developer with 8+ years building web applications."
+  },
+  "piano": {
+    "profile_id": "fullstack-developer",
+    "profile_reason": "Full-stack developer with 8+ years building web applications."
+  },
+  "visma": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "boost-ai": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "strise": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "sanity": {
+    "profile_id": "fullstack-developer",
+    "profile_reason": "Full-stack developer with 8+ years building web applications."
+  },
+  "ardoq": {
+    "profile_id": "fullstack-developer",
+    "profile_reason": "Full-stack developer with 8+ years building web applications."
+  },
+  "volue": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "tibber": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "futurice": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "netlight": {
+    "profile_id": "fullstack-developer",
+    "profile_reason": "Full-stack developer with 8+ years building web applications."
+  },
+  "microsoft": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer. Overlap with this company: Python (2 years, production)."
+  },
+  "salesforce": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "amazon-web-services": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "sap": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "accenture": {
+    "profile_id": "servicenow-developer",
+    "profile_reason": "ServiceNow developer and consultant."
+  },
+  "ibm": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "oracle": {
+    "profile_id": "servicenow-developer",
+    "profile_reason": "ServiceNow developer and consultant."
+  },
+  "norsk-regnesentral": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "sintef": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "ife": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "norce": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
+  },
+  "ffi": {
+    "profile_id": "ai-developer",
+    "profile_reason": "Applied AI developer."
   }
 }
